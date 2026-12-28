@@ -1,0 +1,30 @@
+/**
+ * What some sets do besides what's drawn on them, by set.
+ *
+ * `BENDS` is GLSL that moves the die's shape. It changes `at`, where a point of it is, and starts with:
+ *
+ * - `up`      which way is up from the table, and `size`, how far the middle of a side is from the middle of the die
+ * - `hit`     jumps up to 1 when it hits something, and fades in about a second. `since` is the seconds since then
+ * - `poke`    the seconds since someone clicked it, which is huge if nobody has
+ * - `time`    in seconds
+ *
+ * It's best kept to squashing, leaning and shifting, as the sides are flat and have few points to move.
+ *
+ * `KINDS` is how many kinds of it there are to pick from, which its look has as `dndKind`, from 0. Their names are in `lang`.
+ *
+ * `DAMAGE` is the sets that are for a type of damage, and have its name. Players and the GM can have them thrown for it: see ../damage.mjs.
+ */
+export const BENDS = {
+  bludgeoning: /* glsl */`
+    // It lands as if it weighs ten times as much: flat, and no springing back up past its own height
+    float high = dot(at, up), flat_ = hit * smoothstep(0.0, 0.03, since);
+    at = ((at - (up * high)) * (1.0 + (0.09 * flat_))) + (up * ((high * (1.0 - (0.18 * flat_))) - (size * 0.18 * flat_)));`,
+  thunder: /* glsl */`
+    // It rings like a drum that's been struck
+    vec3 along = normalize(cross(up, vec3(0.31, 0.17, 0.94)));
+    at += along * size * 0.09 * hit * sin(since * 75.0);`
+};
+export const KINDS = {};
+export const DAMAGE = [
+  "slashing", "piercing", "bludgeoning", "fire", "cold", "lightning", "thunder", "acid", "poison", "force", "necrotic", "radiant", "psychic"
+];
