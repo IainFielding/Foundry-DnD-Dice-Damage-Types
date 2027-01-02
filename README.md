@@ -10,7 +10,7 @@ Roll fire dice for fire damage in Foundry VTT. There are 13 sets for [Dice So Ni
 
 ## The dice
 
-Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow, and sets marked 🐾 can leave a trail, which starts turned off.
+Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow, and sets marked 🐾 can leave a trail.
 
 [Steel and Stone](#steel-and-stone) · [Wild Elements](#wild-elements) · [Raw Magic](#raw-magic)
 
@@ -121,12 +121,12 @@ It works for damage rolls in D&D, and for a roll with the type in it, such as `/
 
 ## Settings
 
-These are in Dice So Nice's settings: choose the cog beside your dice pack. Each set has its own, and everyone sees what you pick.
+These are in Dice So Nice's settings: choose the cog beside your dice pack. Each set has its own, and everyone sees what you pick. Only **Animated dice** starts turned on, so the rest are yours to turn on if you'd like them.
 
 - **Animated dice:** turn it off to have a set's dice stay still.
 - **The highest side:** to have the D&D dragon ampersand in place of the highest number, such as the 20 on a d20, use **Highest side**. The d4 and the coin stay as they are. It's only in D&D worlds, as the ampersand comes from the D&D system.
-- **Trails:** Fire can leave embers and Acid can leave drips. They start turned off, as damage is often a lot of dice at once. To turn a set's trail on or off, use **Trail on the table**.
-- **Reacting to the roll:** sets marked 🔆 can shine brighter when a die rolls its highest number, and dim at its lowest. It starts turned off. To turn it on for a set, use **React to the highest and lowest numbers**. Coins, d2s, d4s and hidden rolls never react, and nor do any dice while **Animated dice** is off.
+- **Trails:** Fire can leave embers and Acid can leave drips. They start turned off. To turn a set's trail on, use **Trail on the table**.
+- **Reacting to the roll:** every set can react when a die rolls its highest number, or its lowest. Sets marked 🔆 shine brighter, or dim. On the others a bright gleam crosses the die, or its colour drains away. It starts turned off. To turn it on for a set, use **React to the highest and lowest numbers**. Coins, d2s, d4s and hidden rolls never react, and nor do any dice while **Animated dice** is off.
 - **Hitting things:** Slashing, Bludgeoning, Lightning, Thunder and Force flash or bend when they hit something. Hidden rolls don't, and nor do any dice while **Animated dice** is off.
 - **Flashing lights:** if you've turned on Foundry's **Photosensitive Mode**, dice don't flash, bend or react to rolls on your screen.
 - **Seeing them for longer:** Dice So Nice clears dice away two seconds after they land. To give them longer, raise **Millisecs Before Hiding** or turn off **Automatically Hide** in its settings.

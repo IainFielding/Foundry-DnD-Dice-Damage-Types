@@ -13,9 +13,8 @@
  * - `dull`     that slime has no spots of wet shine on it
  * - `kinds`    what's different for each of the set's kinds, by number, such as { 1: { colours: [...] } }, or null for none
  * - `also`     something else now and then, with how often
- * - `off`      that it only leaves one if a player turns it on
  */
 export const TRAILS = {
-  fire: { kind: "ember", colours: ["ff5008", "ffd060"], size: 0.35, every: 0.4, life: 2.5, strong: 0.9, spread: 0.25, glow: 0.5, off: true },
-  acid: { kind: "slime", colours: ["78c010", "d8ff40"], size: 0.4, every: 0.5, life: 3, strong: 0.8, spread: 0.25, off: true }
+  fire: { kind: "ember", colours: ["ff5008", "ffd060"], size: 0.35, every: 0.4, life: 2.5, strong: 0.9, spread: 0.25, glow: 0.5 },
+  acid: { kind: "slime", colours: ["78c010", "d8ff40"], size: 0.4, every: 0.5, life: 3, strong: 0.8, spread: 0.25 }
 };
